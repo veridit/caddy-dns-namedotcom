@@ -42,7 +42,6 @@ require (
 	google.golang.org/protobuf v1.36.6 // indirect
 )
 
-// Temporary: Once https://github.com/libdns/namedotcom/pull/4 is merged,
-// this replace directive can be removed and the version above updated.
-// Using local path for now, will update to use the actual upstream once merged.
-replace github.com/libdns/namedotcom => ../libdns-namedotcom
+// Working branch: points to veridit fork for xcaddy builds
+// Once upstream PRs are merged, switch back to upstream packages
+replace github.com/libdns/namedotcom => github.com/veridit/libdns-namedotcom v0.0.0-20260114100524-7e6944055c39
